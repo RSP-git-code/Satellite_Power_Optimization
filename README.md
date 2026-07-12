@@ -10,8 +10,8 @@ Reinforcement learning-based energy management for a satellite's power subsystem
 Satellites operate on a strict energy budget: solar panels only generate power while in sunlight, and the battery must be managed carefully to survive eclipse periods without depleting below a critical threshold. This project frames satellite power management as a **Markov Decision Process** and trains a **Proximal Policy Optimization (PPO)** agent (via Stable-Baselines3) to learn an energy-aware control policy.
 
 The project has two parts:
-1. **Battery characterization** — real battery telemetry (voltage, current, capacity, temperature) is loaded from a `.mat` dataset and visualized to understand charge/discharge behavior.
-2. **RL environment & training** — a custom `gymnasium` environment (`SatellitePowerEnv`) simulates orbital sunlight cycles, battery state-of-charge dynamics, and mode-dependent power draw. A PPO agent is trained to balance survival (battery health) against performance (science mode usage).
+1. **Battery characterization** : real battery telemetry (voltage, current, capacity, temperature) is loaded from a `.mat` dataset and visualized to understand charge/discharge behavior.
+2. **RL environment & training** : a custom `gymnasium` environment (`SatellitePowerEnv`) simulates orbital sunlight cycles, battery state-of-charge dynamics, and mode-dependent power draw. A PPO agent is trained to balance survival (battery health) against performance (science mode usage).
 
 ## References:
 **Dataset from [NASAEARTHDATA](https://data.nasa.gov/dataset/small-satellite-power-simulation)**:
