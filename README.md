@@ -14,9 +14,9 @@ The project has two parts:
 2. **RL environment & training** : a custom `gymnasium` environment (`SatellitePowerEnv`) simulates orbital sunlight cycles, battery state-of-charge dynamics, and mode-dependent power draw. A PPO agent is trained to balance survival (battery health) against performance (science mode usage).
 
 ## References:
-**Dataset from [NASAEARTHDATA](https://data.nasa.gov/dataset/small-satellite-power-simulation)**:
-This dataset was used to understand how different battery factors :voltage, current, capacity, temperature, and energy  behave and relate to each other over time (e.g., how voltage decays with time, how capacity/state-of-charge drains during discharge cycles). These real-world relationships informed how the RL environment's physics (battery charge/discharge dynamics) were modeled and normalized before training the PPO agent.
-
+* Dataset from [NASAEARTHDATA](https://data.nasa.gov/dataset/small-satellite-power-simulation):
+- This dataset was used to understand how different battery factors :voltage, current, capacity, temperature, and energy  behave and relate to each other over time (e.g., how voltage decays with time, how capacity/state-of-charge drains during discharge cycles). These real-world relationships informed how the RL environment's physics (battery charge/discharge dynamics) were modeled and normalized before training the PPO agent.
+* [Project Report](https://drive.google.com/file/d/17pT7KwxpxvwXKA9Ina7tnMi423NP2rd_/view?usp=sharing)
 ---
 
 ## ⚙️ How It Works
@@ -118,6 +118,9 @@ satellite-power-optimization-rl/
 │   └── satellite_space_demo.gif
 └── README.md
 ```
+## 📁Project Report: 
+
+
 
 ---
 
