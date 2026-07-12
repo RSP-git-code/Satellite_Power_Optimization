@@ -1,9 +1,7 @@
 # Satellite_Power_Optimization
 # 🛰️ Satellite Power Optimization using Reinforcement Learning
 
-Reinforcement learning-based energy management for a satellite's power subsystem — a **PPO agent** learns to switch between operating modes (Deep Safe, Power Saving, Normal, High Performance, Emergency) to keep the battery healthy while maximizing science/operational output across repeated sunlight/eclipse orbit cycles.
-
-> Suggested repo name: **`satellite-power-optimization-rl`**
+Reinforcement learning-based energy management for a satellite's power subsystem — a **PPO agent** learns to switch between operating modes (Deep Safe, Power Saving, Normal, High Performance, Emergency) to keep the battery healthy while maximizing science/operational output across repeated sunlight/eclipse orbit cycles.This project was made for Reinforcement Learning Course and for the project to understand the nevironment and the factors  affected by the environment was analysed through NASAEARTHDATA dataset availabel 
 
 ---
 
@@ -14,6 +12,10 @@ Satellites operate on a strict energy budget: solar panels only generate power w
 The project has two parts:
 1. **Battery characterization** — real battery telemetry (voltage, current, capacity, temperature) is loaded from a `.mat` dataset and visualized to understand charge/discharge behavior.
 2. **RL environment & training** — a custom `gymnasium` environment (`SatellitePowerEnv`) simulates orbital sunlight cycles, battery state-of-charge dynamics, and mode-dependent power draw. A PPO agent is trained to balance survival (battery health) against performance (science mode usage).
+
+## References:
+**Dataset from [NASAEARTHDATA](https://data.nasa.gov/dataset/small-satellite-power-simulation)**:
+This dataset was used to understand how different battery factors — voltage, current, capacity, temperature, and energy — behave and relate to each other over time (e.g., how voltage decays with time, how capacity/state-of-charge drains during discharge cycles). These real-world relationships informed how the RL environment's physics (battery charge/discharge dynamics) were modeled and normalized before training the PPO agent.
 
 ---
 
