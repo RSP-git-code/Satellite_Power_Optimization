@@ -57,23 +57,29 @@ Save images/gifs in an `assets/` folder in the repo and update the paths accordi
 
 ### 🔋 Battery Telemetry Analysis
 
-| Voltage vs Time | Current vs Time |
-|---|---|
-| ![Voltage Curve](assets/voltage_curve.png) | ![Current Curve](assets/current_curve.png) |
+ <img width="579" height="356" alt="image" src="https://github.com/user-attachments/assets/1a866efa-15c8-4f67-8c2e-ae7f8882bea3" />
+ 
 
-**Battery State of Charge (SoC) Dynamics**
+ <img width="521" height="373" alt="image" src="https://github.com/user-attachments/assets/fcf67578-743c-434e-b254-432390020d34" />
+ 
 
-![Battery SoC](assets/battery_soc.png)
+
+<img width="702" height="369" alt="image" src="https://github.com/user-attachments/assets/c8701ba7-85d6-44ce-aee4-187b29c598b2" />
 
 ### 🤖 Trained Agent Performance
 
 **Learned Energy Strategy — Battery SoC, Sunlight, and Mode Selection over Time**
 
-![Agent Strategy](assets/agent_strategy.png)
+<img width="244" height="282" alt="image" src="https://github.com/user-attachments/assets/d705f4a0-897b-4f0a-82b0-65bacae409a7" />
 
-### 🎥 Orbit Simulation Demo
+<img width="751" height="334" alt="image" src="https://github.com/user-attachments/assets/d34b523f-2e06-4908-b68f-574cdc7af704" />
 
-![Satellite Orbit Demo](assets/satellite_space_demo.gif)
+
+
+
+
+### 🎥 Orbit Simulation Demo :
+https://drive.google.com/file/d/17iJeuWL8jLCM26jP6sl7yM-DzoTzMpiA/view?usp=drive_link
 
 ---
 
